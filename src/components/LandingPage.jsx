@@ -1,4 +1,4 @@
-import { useState, useEffect, useRef } from "react"
+import { useState } from "react"
 import {
   ShieldCheck, Scale, MailCheck, CalendarClock, Lock, Files, Timer,
   Landmark, MessageSquareWarning, UserRound, Building2, Brush, Check,
@@ -41,45 +41,6 @@ const FEATURES = [
     desc: "Create the invoice in Hielda — or import a purchase order — and it's watched from day one. A client with several overdue invoices gets one statement of account, not five chases.",
   },
 ]
-
-/**
- * The number that moves. £3,000 at the statutory rate earns about 97p a
- * day; shown to four places it visibly ticks every few seconds, which is the
- * whole emotional argument for the product in one line. Starts at zero on
- * the server and on first paint, so the prerendered HTML matches.
- */
-function LiveInterest() {
-  // The number is written straight into the DOM node, not through React
-  // state. A React re-render every second was crashing the page for a
-  // user whose browser (Chrome translate, or an extension such as
-  // Grammarly / Dark Reader) rewrites text nodes: React then tried to
-  // replace a node that was no longer where it left it — "removeChild:
-  // the node to be removed is not a child of this node" — and the error
-  // boundary took the whole landing page down (22 Sep 2026). Updating
-  // textContent on a ref means React never reconciles that node again.
-  const numRef = useRef(null)
-  useEffect(() => {
-    const start = Date.now()
-    const perDay = 3000 * (getRate() / 100) / 365
-    const tick = () => {
-      const el = numRef.current
-      if (!el) return
-      try { el.textContent = `£${(perDay * (Date.now() - start) / 864e5).toFixed(4)}` } catch {}
-    }
-    const id = setInterval(tick, 1000)
-    return () => clearInterval(id)
-  }, [])
-  return (
-    <p className={s.liveInterest} translate="no">
-      <Timer size={14} />
-      <span>
-        Since you opened this page, this invoice has earned another{" "}
-        <strong className={s.liveInterestNum} ref={numRef}>£0.0000</strong> in interest.
-        It never stops.
-      </span>
-    </p>
-  )
-}
 
 // Verbatim from users (their Product Hunt reviews never surfaced, so they
 // sent them directly). Unattributed by request.
@@ -206,7 +167,6 @@ export default function LandingPage({ onGetStarted, onPrivacy, onCalculator, isM
               <Check size={14} strokeWidth={3} /> Paid in full, 3 days later
             </div>
           </div>
-          <LiveInterest />
         </section>
       </div>
 

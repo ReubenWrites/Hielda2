@@ -216,28 +216,6 @@
   font-family: var(--mono);
   color: var(--ac);
 }
-.liveInterest {
-  display: flex;
-  align-items: flex-start;
-  justify-content: center;
-  gap: 8px;
-  margin: 28px auto 0;
-  max-width: 520px;
-  font-size: 13px;
-  color: var(--tm);
-  line-height: 1.5;
-}
-.liveInterest svg {
-  flex: none;
-  margin-top: 2px;
-  color: var(--ac);
-}
-.liveInterestNum {
-  font-family: var(--mono, ui-monospace, monospace);
-  color: var(--ac);
-  font-variant-numeric: tabular-nums;
-}
-
 /* ── Press quotes ── */
 .quotesSection {
   padding: 8px 48px 40px;
@@ -270,7 +248,7 @@
   color: var(--tx);
 }
 .quoteName::before {
-  content: "4  ";
+  content: "\2014\00a0";
   color: var(--tm);
 }
 .quoteBubble {
