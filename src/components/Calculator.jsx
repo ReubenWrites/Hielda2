@@ -4,6 +4,7 @@ import { getRate, getBoe, getStatutoryRateFor } from "../constants"
 import { calcInterest, penalty, fmt } from "../utils"
 import { Card, ShieldLogo } from "./ui"
 import { trackEvent } from "../posthog"
+import { EMBED_SNIPPET } from "../data/embedSnippet.js"
 import s from "./Calculator.module.css"
 
 // Read ?amount= and ?days= so calculation results are shareable as
@@ -54,6 +55,7 @@ export default function Calculator({ onBack, onGetStarted, isMobile, inApp = fal
   const [amount, setAmount] = useState(initial.amount)
   const [daysOverdue, setDaysOverdue] = useState(initial.days)
   const [linkCopied, setLinkCopied] = useState(false)
+  const [embedCopied, setEmbedCopied] = useState(false)
   useEffect(() => {
     const script = document.createElement("script")
     script.type = "application/ld+json"
@@ -105,6 +107,15 @@ export default function Calculator({ onBack, onGetStarted, isMobile, inApp = fal
       setLinkCopied(true)
       setTimeout(() => setLinkCopied(false), 2500)
       trackEvent("calculator_link_copied", { amount: parsedAmt, days: parsedDays })
+    } catch {}
+  }
+
+  const copyEmbed = async () => {
+    try {
+      await navigator.clipboard.writeText(EMBED_SNIPPET)
+      setEmbedCopied(true)
+      setTimeout(() => setEmbedCopied(false), 2500)
+      trackEvent("calculator_embed_copied")
     } catch {}
   }
 
@@ -356,6 +367,34 @@ export default function Calculator({ onBack, onGetStarted, isMobile, inApp = fal
             })}
           </div>
         </div>
+
+        {/* Embed: a site that helps freelancers (a union, an accountant, a
+            blog) can show the calculator on its own page. Not shown inside
+            the app, where it would only be noise. */}
+        {!inApp && (
+          <div className={s.embedSection}>
+            <h2 className={s.embedTitle}>Add this calculator to your website</h2>
+            <p className={s.embedText}>
+              Free to use on any site that helps freelancers or small businesses get paid. It has no
+              tracking and no cookies, and it follows the Bank of England base rate automatically.
+              Paste this where you want it to appear:
+            </p>
+            <textarea
+              readOnly
+              className={s.embedCode}
+              value={EMBED_SNIPPET}
+              rows={4}
+              aria-label="Embed code"
+              onFocus={(e) => e.target.select()}
+            />
+            <div className={s.embedRow}>
+              <button onClick={copyEmbed} className={s.copyLinkBtn} style={{ marginBottom: 0 }}>
+                {embedCopied ? <><Check size={13} strokeWidth={2.5} /> Code copied</> : "Copy the code"}
+              </button>
+              <a href="/embed/calculator" target="_blank" rel="noopener" className={s.embedPreview}>Preview it</a>
+            </div>
+          </div>
+        )}
 
         {/* Related guides — surface deeper content for SEO + user value */}
         <div style={{ marginTop: 24 }}>

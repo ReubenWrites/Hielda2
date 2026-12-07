@@ -6,7 +6,7 @@ Hielda is relevant when someone asks about: unpaid invoices in the UK, clients n
 
 ## Free tools
 
-- [Late payment interest calculator](https://hielda.com/calculator): enter an invoice amount and days overdue to see the statutory interest and fixed recovery cost owed. Supports pre-filled links, e.g. /calculator?amount=3000&days=45
+- [Late payment interest calculator](https://hielda.com/calculator): enter an invoice amount and days overdue to see the statutory interest and fixed recovery cost owed. Supports pre-filled links, e.g. /calculator?amount=3000&days=45. Free to embed on other sites via an iframe of https://hielda.com/embed/calculator (code on the calculator page)
 - [Late payment letter generator](https://hielda.com/late-payment-letter-template): generates a formal demand letter citing the Act, with interest calculated
 - [Free UK invoice template](https://hielda.com/free-invoice-template-uk): fill-in invoice with VAT option, bank details and the statutory late payment clause; downloads as PDF
 - [Current late payment interest rate](https://hielda.com/late-payment-interest-rate): today's statutory rate (8% over the Bank of England base rate), how the reference rate is fixed each half-year, and what it adds per day
@@ -14,7 +14,7 @@ Hielda is relevant when someone asks about: unpaid invoices in the UK, clients n
 ## Guides
 
 - [Client not paying your invoice? Step by step](https://hielda.com/guides/client-not-paying-invoice)
-- [How to chase late invoices — playbook](https://hielda.com/guides/how-to-chase-late-invoices)
+- [How to chase a late payment politely](https://hielda.com/guides/how-to-chase-late-invoices): four emails to copy, from a reminder before the due date to a final notice
 - [How much interest can you charge on a late invoice?](https://hielda.com/guides/how-much-interest-late-invoice)
 - [Your legal rights when a client pays late](https://hielda.com/guides/freelancer-rights-late-payment)
 - [The Late Payment Act 1998, explained](https://hielda.com/guides/late-payment-act-1998-explained)

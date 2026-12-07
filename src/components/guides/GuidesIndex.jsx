@@ -4,13 +4,13 @@ import s from "./guides.module.css"
 const GUIDES = [
   {
     href: "/guides/client-not-paying-invoice",
-    title: "Client not paying your invoice? What to do, step by step",
+    title: "Client paying late or not paying? What to do, step by step",
     desc: "The practical escalation path when a client won't pay: ruling out admin slip-ups, polite chases, statutory charges, the Letter Before Action, and court — plus the mistakes to avoid.",
   },
   {
     href: "/guides/how-to-chase-late-invoices",
-    title: "How to chase late invoices — a practical playbook for UK freelancers",
-    desc: "Day-by-day timeline used by professional accounts teams, adapted for solo freelancers and small businesses. Covers gentle reminders, formal letters, and when to escalate.",
+    title: "How to chase a late payment politely: what to say and when",
+    desc: "Four emails to copy, from a reminder before the due date to a final notice, with the timing and wording that get invoices paid without souring the relationship.",
   },
   {
     href: "/guides/how-much-interest-late-invoice",
@@ -19,7 +19,7 @@ const GUIDES = [
   },
   {
     href: "/guides/freelancer-rights-late-payment",
-    title: "Your legal rights when a client pays late",
+    title: "Late payment rights for UK freelancers",
     desc: "UK law is unusually strong on late payment — statutory interest, fixed recovery costs, six years to claim, and court access without a solicitor. Most freelancers never use any of it.",
   },
   {

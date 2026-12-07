@@ -2,8 +2,8 @@ import { getRate } from "../../constants"
 import GuideLayout from "./GuideLayout"
 import s from "./guides.module.css"
 
-const TITLE = "Client not paying your invoice? What to do, step by step"
-const LEDE = "An unpaid invoice almost always falls into one of three categories — and the right response is different for each. Here's how to work out which one you're dealing with, and the exact sequence of steps that gets you paid without burning the relationship or ending up in court."
+const TITLE = "Client paying late or not paying your invoice? What to do, step by step"
+const LEDE = "If a client pays late or has stopped answering, start by working out why. An unpaid invoice almost always falls into one of three categories — and the right response is different for each. Here's how to work out which one you're dealing with, and the exact sequence of steps that gets you paid without burning the relationship or ending up in court."
 const CANONICAL = "/guides/client-not-paying-invoice"
 
 const FAQS = [

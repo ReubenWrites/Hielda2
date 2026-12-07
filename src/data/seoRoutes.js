@@ -198,18 +198,18 @@ export const SEO_ROUTES = [
     path: "/guides/how-to-chase-late-invoices",
     datePublished: "2026-05-18",
     file: "guides-how-to-chase-late-invoices.html",
-    title: "How to chase late invoices: a UK playbook — Hielda",
+    title: "How to chase a late payment politely (UK): emails to send — Hielda",
     description:
-      "Day-by-day timeline professional accounts teams use to chase late invoices, adapted for freelancers. Covers reminders, formal letters, and when to escalate.",
+      "How to chase an overdue invoice tactfully: four emails to copy, from a reminder before the due date to a final notice, and when to send each one.",
     ogImage: `${SITE}/og/guide-how-to-chase.png`,
   },
   {
     path: "/guides/client-not-paying-invoice",
     datePublished: "2026-06-11",
     file: "guides-client-not-paying-invoice.html",
-    title: "Client not paying your invoice? What to do — Hielda",
+    title: "Client paying late or not paying? What to do (UK) — Hielda",
     description:
-      "Step-by-step for UK freelancers when a client won't pay: polite chases, statutory charges, a Letter Before Action, court — and the mistakes to avoid.",
+      "What to do when a client pays late or won't pay an invoice: polite chases, statutory charges, a Letter Before Action, court, and the mistakes to avoid.",
     ogImage: `${SITE}/og/guide-client-not-paying.png`,
   },
   {
@@ -297,9 +297,9 @@ export const SEO_ROUTES = [
     path: "/guides/freelancer-rights-late-payment",
     datePublished: "2026-06-11",
     file: "guides-freelancer-rights-late-payment.html",
-    title: "Your legal rights when a client pays late (UK) — Hielda",
+    title: "Late payment rights for UK freelancers: what you can claim — Hielda",
     description:
-      "UK freelancers' late-payment rights: statutory interest, fixed recovery costs, six years to claim, and court access without a solicitor. How to use them.",
+      "Late payment as a freelancer: UK law gives you statutory interest, a fixed fee per invoice, six years to claim and court access without a solicitor.",
     ogImage: `${SITE}/og/guide-freelancer-rights.png`,
   },
   // Letter template library (Nov 2026). Search Console showed impressions

@@ -2,7 +2,7 @@ import { getRate } from "../../constants"
 import GuideLayout from "./GuideLayout"
 import s from "./guides.module.css"
 
-const TITLE = "Your legal rights when a client pays late — UK freelancer's guide"
+const TITLE = "Late payment rights for UK freelancers: what the law gives you when a client pays late"
 const LEDE = "UK law gives freelancers some of the strongest late-payment protections in the world: automatic interest, fixed compensation per invoice, recoverable chasing costs, and six years to claim. Most freelancers use none of them. Here are the five rights you already have — no contract clause required."
 const CANONICAL = "/guides/freelancer-rights-late-payment"
 
